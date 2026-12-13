@@ -1,25 +1,32 @@
 # Welcome to my github, my name is Andrea Porro 👋
 
-## 🧑‍🎓About Me
-- 🎓**Education:**
+## 🧑‍🎓 About Me
+
+- 🎓 **Education:**
   - MSc in **Data Science** @ *University of Milano-Bicocca* (2025 – present)
   - BSc in **Statistics and Information Management** @ *University of Milano-Bicocca* (2022 – 2025)
-- 📌**Focus:** Machine Learning, Statistical Modelling, Data Visualization, NLP, Deep Learning
-- 🎯**Particularly interested in:** data analysis at the level of institutions and organizations (EU/Eurostat-style data, public opinion research)
-- 🌍**Location:** Milan, 🇮🇹
+- 📌 **Focus:** Machine Learning, NLP, Explainable AI (XAI), Deep Learning, Statistical Modelling, Data Visualization
+- 🎯 **Particularly interested in:** data analysis at the level of institutions and organizations (EU/Eurostat-style data, public opinion research)
+- 🗣️ **Languages:** Italian (native), English (C1), Spanish (B2), French (A2)
+- 💼 **Open to:** internship opportunities in data science and analytics, in Italy, starting mid-March / early April 2027
+- 🌍 **Location:** Milan, Italy
 
 ## 🧰 Tech Stack
 
+
 | Area | Tools |
 |---|---|
-| **Languages & Query** | Python · R · SQL · Neo4j |
-| **Reports & Documentation** | LaTeX · Overleaf |
-| **ML & DL** | Scikit-learn · TensorFlow/Keras · Predictive Models · Neural Networks · Transfer Learning & Fine-tuning · XAI · Clustering |
-| **Statistical Modelling** | GLM · Logistic Regression · Bootstrap Methods · Hypothesis Testing · PCA · and other methods |
-| **NLP** | Text Preprocessing · Word Embeddings · Transformers (BERT/GPT-style) · Hugging Face · Sentiment Analysis · Topic Modelling · Text Classification |
-| **Ops & Workflow** | Git/GitHub · VS Code · RStudio |
+| **Languages & Query** | Python · R · SQL · KNIME |
+| **Python Libraries** | Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · TensorFlow/Keras · spaCy |
+| **ML & DL** | Predictive Models (Random Forest, SVM, XGBoost) · Neural Networks (CNN) · Transfer Learning & Fine-tuning · Ensemble Methods · Clustering · Computer Vision · Hyperparameter Tuning |
+| **NLP** | Text Preprocessing · Word Embeddings · Transformers (BERT, RoBERTa) · Hugging Face · Sentiment & Emotion Analysis · Topic Modeling (BERTopic) · Text Classification |
+| **Explainable AI** | SHAP · LIME · Grad-CAM |
+| **Statistical Modeling** | GLM · Logistic Regression · Bootstrap Methods · Hypothesis Testing · PCA · Poset Theory · and other methods |
+| **Data Management & Viz** | Relational Databases (SQLite) · REST APIs · Reddit API (PRAW) · Data Cleaning · Data Visualization (Matplotlib, Seaborn, Datawrapper) |
+| **Reports & Documentation** | LaTeX · Overleaf · R Markdown · PowerPoint · Canva |
+| **Ops & Workflow** | Git/GitHub · VS Code · RStudio · Jupyter · Google Colab · Gradio |
 
-*Also exposed to: SPSS, KNIME, MongoDB, SAS*
+*Also exposed to: SPSS, SAS, MongoDB, Neo4j, Databricks*
 
 ## 📂 Featured Projects
 
