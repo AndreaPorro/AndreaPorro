@@ -7,7 +7,8 @@
   - BSc in **Statistics and Information Management** @ *University of Milano-Bicocca* (2022 – 2025)
 - 📌 **Focus:** Machine Learning, NLP, Explainable AI (XAI), Deep Learning, Statistical Modelling, Data Visualization
 - 🎯 **Particularly interested in:** data analysis at the level of institutions and organizations (EU/Eurostat-style data, public opinion research)
-- 🗣️ **Languages:** Italian (native), English (professional working proficiency, B2+, MSc taught in English), Spanish (limited working proficiency, B2), French (elementary proficiency, A2)- 💼 **Open to:** internship opportunities in data science and analytics, in Italy, starting mid-March / early April 2027
+- 🗣️ **Languages:** Italian (native), English (professional working proficiency, B2+, MSc taught in English), Spanish (limited working proficiency, B2), French (elementary proficiency, A2)
+- 💼 **Open to:** internship opportunities in data science and analytics, in Italy, starting mid-March / early April 2027
 - 🌍 **Location:** Milan, Italy
 
 ## 🧰 Tech Stack
