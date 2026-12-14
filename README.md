@@ -45,3 +45,5 @@
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:porro.andrea2003@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andreaporro-ds/)
+[![CV English](https://img.shields.io/badge/CV-English-1F3A5F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/AndreaPorro/AndreaPorro/raw/main/cv/Andrea_Porro_CV_EN.pdf)
+[![CV Italiano](https://img.shields.io/badge/CV-Italiano-1F3A5F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/AndreaPorro/AndreaPorro/raw/main/cv/Andrea_Porro_CV_IT.pdf)
