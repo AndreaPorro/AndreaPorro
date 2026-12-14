@@ -7,8 +7,8 @@
   - BSc in **Statistics and Information Management** @ *University of Milano-Bicocca* (2022 – 2025)
 - 📌 **Focus:** Machine Learning, NLP, Explainable AI (XAI), Deep Learning, Statistical Modelling, Data Visualization
 - 🎯 **Particularly interested in:** data analysis at the level of institutions and organizations (EU/Eurostat-style data, public opinion research)
-- 🗣️ **Languages:** Italian (native), English (professional working proficiency, B2+, MSc taught in English), Spanish (limited working proficiency, B2), French (elementary proficiency, A2)
-- 💼 **Open to:** internship opportunities in data science and analytics, in Italy, starting mid-March / early April 2027
+- 🗣️ **Languages:** Italian (native), English (professional working proficiency, B2+, MSc taught in English), Spanish (professional working proficiency, B2), French (elementary proficiency, A2)
+- 💼 **Open to:** internship opportunities in data science and analytics, in Milan, Italy, starting April 2027
 - 🌍 **Location:** Milan, Italy
 
 ## 🧰 Tech Stack
@@ -45,5 +45,5 @@
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:porro.andrea2003@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andreaporro-ds/)
-[![CV English](https://img.shields.io/badge/CV-English-1F3A5F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/AndreaPorro/AndreaPorro/raw/main/cv/Andrea_Porro_CV_EN.pdf)
-[![CV Italiano](https://img.shields.io/badge/CV-Italiano-1F3A5F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/AndreaPorro/AndreaPorro/raw/main/cv/Andrea_Porro_CV_IT.pdf)
+[![CV English](https://img.shields.io/badge/CV-English-1F3A5F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/AndreaPorro/AndreaPorro/blob/main/Andrea_Porro_CV_EN.pdf)
+[![CV Italiano](https://img.shields.io/badge/CV-Italiano-1F3A5F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/AndreaPorro/AndreaPorro/blob/main/Andrea_Porro_CV_IT.pdf)
