@@ -13,18 +13,11 @@
 
 ## 🧰 Tech Stack
 
-
 | Area | Tools |
 |---|---|
-| **Languages & Query** | Python · R · SQL · KNIME |
-| **Python Libraries** | Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · TensorFlow/Keras · spaCy |
-| **ML & DL** | Predictive Models (Random Forest, SVM, XGBoost) · Neural Networks (CNN) · Transfer Learning & Fine-tuning · Ensemble Methods · Clustering · Computer Vision · Hyperparameter Tuning |
-| **NLP** | Text Preprocessing · Word Embeddings · Transformers (BERT, RoBERTa) · Hugging Face · Sentiment & Emotion Analysis · Topic Modeling (BERTopic) · Text Classification |
-| **Explainable AI** | SHAP · LIME · Grad-CAM |
-| **Statistical Modeling** | GLM · Logistic Regression · Bootstrap Methods · Hypothesis Testing · PCA · Poset Theory · and other methods |
-| **Data Management & Viz** | Relational Databases (SQLite) · REST APIs · Reddit API (PRAW) · Data Cleaning · Data Visualization (Matplotlib, Seaborn, Datawrapper) |
-| **Reports & Documentation** | LaTeX · Overleaf · R Markdown · PowerPoint · Canva |
-| **Ops & Workflow** | Git/GitHub · VS Code · RStudio · Jupyter · Google Colab · Gradio |
+| **Languages** | Python · R · SQL · KNIME |
+| **Reports & Documentation** | Overleaf · R Markdown · PowerPoint · Canva · Datawrapper |
+| **Workflow** | Git/GitHub · Google Colab · VS Code |
 
 *Also exposed to: SPSS, SAS, MongoDB, Neo4j, Databricks*
 
