@@ -21,6 +21,8 @@
 
 *Also exposed to: SPSS, SAS, MongoDB, Neo4j, Databricks*
 
+*For a detailed view of the methods and tools I use, see the projects below.*
+
 ## 📂 Featured Projects
 
 | Project | What it does | Stack |
